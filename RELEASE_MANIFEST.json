@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "tr_grip_model.pth",
+      "run": "tr_grip",
+      "sha256": "a9f8bf99b53140b3fe77acf7603585b766bde5b92ca9a017488d99355cc9e243",
+      "mb": 0.4
+    }
+  ]
+}
