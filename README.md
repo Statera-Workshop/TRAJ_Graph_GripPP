@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| GRIP++ | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | fail(below_min) | -0.117 | 0 / 1 |
+| GRIP++ | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | fail(below_min) | -0.117 | 0 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: skill = 1 - ADE / ADE of constant velocity (one prediction per agent; hig
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `tr_grip` | -0.117 | 0.000 | 0.000 | 0.683 -> 0.384 | fail(below_min) |
+| 778 | `tr_grip_s778` | -0.134 | 0.000 | 0.000 | 0.688 -> 0.392 | fail(below_min) |
+| 779 | `tr_grip_s779` | -0.081 | 0.000 | 0.000 | 0.700 -> 0.387 | fail(below_min) |
+| 780 | `tr_grip_s780` | -0.101 | 0.000 | 0.000 | 0.693 -> 0.376 | fail(below_min) |
+| 781 | `tr_grip_s781` | -0.090 | 0.000 | 0.000 | 0.689 -> 0.379 | fail(below_min) |
+
+All 5 finished seeds: mean -0.105, range -0.134 - -0.081 (failed runs included).
 
 ![training loss](curve.png)
 
@@ -55,6 +61,10 @@ Value: skill = 1 - ADE / ADE of constant velocity (one prediction per agent; hig
 **This method did not pass the S rule here (seed 777).** The failed runs are published as they are:
 
 - seed 777 (`tr_grip`): fail(below_min) - -0.11660365199013345 < 1e-06
+- seed 778 (`tr_grip_s778`): fail(below_min) - -0.13446651873344018 < 1e-06
+- seed 779 (`tr_grip_s779`): fail(below_min) - -0.08149150837952135 < 1e-06
+- seed 780 (`tr_grip_s780`): fail(below_min) - -0.10063464948877665 < 1e-06
+- seed 781 (`tr_grip_s781`): fail(below_min) - -0.09017294679328702 < 1e-06
 
 If you can make it pass on the same data and budget, please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files.
 
